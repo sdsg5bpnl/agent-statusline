@@ -1,0 +1,12 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "agent-statusline",
+  "displayName": "Agent Statusline",
+  "version": "1.0.0",
+  "description": "在 Antigravity CLI 狀態列顯示專案、模型、context、花費、agent 狀態與 5h／7d 額度",
+  "author": { "name": "sdsg5bpnl", "url": "https://github.com/sdsg5bpnl" },
+  "homepage": "https://github.com/sdsg5bpnl/agent-statusline",
+  "repository": "https://github.com/sdsg5bpnl/agent-statusline",
+  "license": "MIT",
+  "keywords": ["statusline", "cli", "quota", "context"]
+}

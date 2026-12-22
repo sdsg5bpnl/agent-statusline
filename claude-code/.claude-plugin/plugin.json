@@ -1,0 +1,6 @@
+{
+  "name": "statusline",
+  "version": "1.0.0",
+  "description": "狀態列顯示模型、effort、context、prompt cache 剩餘時間、花費與 5h／7d 用量",
+  "types": "./types/index.d.ts"
+}

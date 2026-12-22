@@ -1,0 +1,11 @@
+{
+  "name": "agent-statusline",
+  "plugins": [
+    {
+      "name": "statusline",
+      "source": { "source": "local", "path": "./codex-cli" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Developer Tools"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "agent-statusline": {
+      "command": "python3",
+      "args": ["-u", "./statusline.py"],
+      "cwd": ".",
+      "env_vars": ["CODEX_HOME"]
+    }
+  }
+}

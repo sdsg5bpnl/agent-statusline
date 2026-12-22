@@ -1,0 +1,7 @@
+{
+  "name": "agent-statusline",
+  "owner": { "name": "sdsg5bpnl" },
+  "plugins": [
+    { "name": "statusline", "source": "./claude-code", "description": "狀態列顯示專案、模型、context、cache、cost 與 5h／7d 用量" }
+  ]
+}

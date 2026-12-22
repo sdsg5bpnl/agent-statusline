@@ -1,0 +1,6 @@
+{
+  "name": "statusline",
+  "version": "1.0.0",
+  "description": "在 Codex CLI 狀態列顯示專案、模型、context、花費與 5h／7d 用量",
+  "mcpServers": "./.mcp.json"
+}
